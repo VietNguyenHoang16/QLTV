@@ -1,0 +1,73 @@
+==========================================
+DANH SÁCH TÀI KHOẢN ĐĂNG NHẬP
+==========================================
+
+File cấu hình: QLTV\Users.config
+
+------------------------------------------
+TÀI KHOẢN QLTV (CHÍNH)
+------------------------------------------
+Username: admin
+Password: admin123
+Site: QLTV
+
+Username: qlvt
+Password: qlvt123
+Site: QLTV
+
+Username: main
+Password: main123
+Site: QLTV
+
+------------------------------------------
+TÀI KHOẢN FRAG1 (SERVER_T1)
+------------------------------------------
+Username: frag1
+Password: frag1123
+Site: Frag1
+
+Username: t1
+Password: t1123
+Site: Frag1
+
+Username: server_t1
+Password: t1123
+Site: Frag1
+
+Username: frag1_admin
+Password: frag1123
+Site: Frag1
+
+------------------------------------------
+TÀI KHOẢN FRAG2 (SERVER_T2)
+------------------------------------------
+Username: frag2
+Password: frag2123
+Site: Frag2
+
+Username: t2
+Password: t2123
+Site: Frag2
+
+Username: server_t2
+Password: t2123
+Site: Frag2
+
+Username: frag2_admin
+Password: frag2123
+Site: Frag2
+
+==========================================
+LƯU Ý:
+==========================================
+- Tất cả tài khoản được lưu trong file: QLTV\Users.config
+- Bạn có thể chỉnh sửa file này để thêm/xóa/sửa tài khoản
+- Nếu file Users.config không tồn tại, hệ thống sẽ tự động xác định site dựa trên username:
+  * Username chứa "frag1", "t1", "server_t1" → Frag1
+  * Username chứa "frag2", "t2", "server_t2" → Frag2
+  * Các username khác → QLTV
+
+==========================================
+
+
+
